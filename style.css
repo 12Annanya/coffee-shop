@@ -1,0 +1,190 @@
+:root {
+    --bg: #FAF9F6;
+    --text: #2D2926;
+    --accent: #8B5E3C;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* --- NAVBAR PILL DESIGN --- */
+.navbar {
+    position: fixed;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1100px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    padding: 15px 40px;
+    border-radius: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.nav-links { display: flex; list-style: none; gap: 30px; align-items: center; }
+.nav-links a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 0.9rem; }
+
+/* --- HERO SECTION --- */
+.hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 20px; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 10vw, 5.5rem); line-height: 1.1; margin: 20px 0; }
+.italic-text { font-style: italic; color: var(--accent); }
+.subtitle { text-transform: uppercase; letter-spacing: 5px; font-size: 0.75rem; color: var(--accent); }
+.btn-main { background: #222; color: white; padding: 16px 45px; border-radius: 50px; text-decoration: none; transition: 0.3s; font-weight: 500; }
+.btn-main:hover { background: var(--accent); transform: translateY(-3px); }
+
+/* --- ACCORDION MENU --- */
+.menu-section { padding: 80px 10%; max-width: 1200px; margin: 0 auto; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 40px; }
+
+.menu-category { margin-bottom: 15px; border-bottom: 1px solid #ddd; }
+.category-btn {
+    width: 100%; background: none; border: none; text-align: left;
+    font-family: 'Playfair Display', serif; font-size: 1.8rem; padding: 25px 0;
+    cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+    color: var(--text);
+}
+
+.category-content {
+    max-height: 0; overflow: hidden; transition: all 0.5s ease-out; background: #fdfaf6; border-radius: 15px;
+}
+
+.category-content.open { max-height: 1200px; padding: 30px; margin-bottom: 20px; }
+
+.menu-item { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px dashed #eee; }
+.price { font-weight: 600; color: var(--accent); }
+
+/* --- MOBILE --- */
+.menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.bar { width: 25px; height: 2px; background: var(--text); }
+
+@media (max-width: 768px) {
+    .menu-toggle { display: flex; }
+    .nav-links {
+        position: fixed; top: 0; right: -100%; height: 100vh; width: 80%;
+        background: white; flex-direction: column; padding: 100px 40px; transition: 0.5s;
+    }
+    .nav-links.active { right: 0; }
+    .hero h1 { font-size: 3rem; }
+}
+
+.parallax-img { height: 450px; background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200') fixed center/cover; }
+footer { padding: 60px; text-align: center; font-size: 0.8rem; color: #999; background: #f4f1ee; }
+
+
+
+/* --- TRENDY ADDRESS SECTION --- */
+.address-section {
+    padding: 100px 10%;
+    background: #fff;
+}
+
+.address-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    border: 1px solid #eee;
+    padding: 60px;
+    border-radius: 40px;
+}
+
+.trendy-address {
+    margin: 30px 0;
+}
+
+.trendy-address .street {
+    font-size: 1.5rem;
+    font-family: 'Playfair Display', serif;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.trendy-address .city-zip {
+    font-size: 1rem;
+    color: var(--accent);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.hours {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Visual element on the right */
+.address-visual {
+    flex-shrink: 0;
+}
+
+.map-circle {
+    width: 200px;
+    height: 200px;
+    background: #fdfaf6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    border: 1px dashed var(--accent);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Responsive fix for Address */
+@media (max-width: 768px) {
+    .address-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+    .map-circle {
+        width: 150px;
+        height: 150px;
+        font-size: 3rem;
+    }
+}
+
+
+/* Find this section in your style.css */
+.btn-main {
+    background: #222;
+    color: white;
+    padding: 16px 45px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    
+    /* ADD OR UPDATE THIS LINE */
+    margin-top: 50px; /* Increase this number to move it further down */
+    
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+
+.nav-links a:active {
+    color: var(--accent) !important; /* Changes to your coffee brown color when pressed */
+    transform: scale(0.95); /* Slight shrink effect for a trendy feel */
+}

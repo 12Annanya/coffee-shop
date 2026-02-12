@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beans & Beyond | Trendy Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="logo">BEANS & BEYOND</div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">The Menu ▾</a>
+                <div class="dropdown-content">
+                    <div class="drop-column">
+                        
+                </div>
+            </li>
+            <!-- <li><a href="#about">Our Story</a></li> -->
+            <li><a href="#location">Find Us</a></li>
+            <li><a href="#" class="nav-btn">About Us</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">Artisanal Roastery</span>
+            <h1>Art of the <br> <span class="italic-text">Perfect Pour.</span></h1>
+            <p>Sustainably sourced, small-batch roasted, served with passion.</p>
+            <a href="#menu" class="btn-main">Explore Menu</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="parallax-img"></div>
+
+        <section id="menu" class="menu-section">
+            <h2 class="section-title">Our <span class="italic-text">Full Menu</span></h2>
+            
+            <div class="menu-category">
+                <button class="category-btn" onclick="toggleMenu('hot-list')">Hot Brews <span>+</span></button>
+                <div id="hot-list" class="category-content">
+                    <div class="menu-item"><span>Espresso Solo</span><span class="price">Rs 250</span></div>
+                    <div class="menu-item"><span>Espresso Doppio</span><span class="price">Rs 350</span></div>
+                    <div class="menu-item"><span>Caffè Americano</span><span class="price">Rs 400</span></div>
+                    <div class="menu-item"><span>Cappuccino Classic</span><span class="price">Rs 450</span></div>
+                    <div class="menu-item"><span>Caffè Latte</span><span class="price">Rs 475</span></div>
+                    <div class="menu-item"><span>Flat White</span><span class="price">Rs 475</span></div>
+                    <div class="menu-item"><span>Cortado</span><span class="price">Rs 425</span></div>
+                    <div class="menu-item"><span>Macchiato</span><span class="price">Rs 350</span></div>
+                    <div class="menu-item"><span>Café au Lait</span><span class="price">Rs 425</span></div>
+                    <div class="menu-item"><span>Red Eye</span><span class="price">Rs 500</span></div>
+                    <div class="menu-item"><span>Vienna Coffee</span><span class="price">Rs 550</span></div>
+                    <div class="menu-item"><span>Turkish Coffee</span><span class="price">Rs 450</span></div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <button class="category-btn" onclick="toggleMenu('iced-list')">Iced Coffee <span>+</span></button>
+                <div id="iced-list" class="category-content">
+                    <div class="menu-item"><span>Classic Cold Brew</span><span class="price">Rs 425</span></div>
+                    <div class="menu-item"><span>Nitro Cold Brew</span><span class="price">Rs 325</span></div>
+                    <div class="menu-item"><span>Iced Oat Milk Latte</span><span class="price">Rs 725</span></div>
+                    <div class="menu-item"><span>Iced Americano</span><span class="price">Rs 440</span></div>
+                    <div class="menu-item"><span>Iced Mocha</span><span class="price">Rs 425</span></div>
+                    <div class="menu-item"><span>Iced Caramel Macchiato</span><span class="price">Rs 575</span></div>
+                    <div class="menu-item"><span>Vietnamese Iced Coffee</span><span class="price">Rs 550</span></div>
+                    <div class="menu-item"><span>Japanese Flash Brew</span><span class="price">Rs 525</span></div>
+                    <div class="menu-item"><span>Iced Dirty Chai</span><span class="price">Rs 625</span></div>
+                    <div class="menu-item"><span>Cold Foam Espresso</span><span class="price">Rs 650</span></div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <button class="category-btn" onclick="toggleMenu('signature-list')">Signature Brews <span>+</span></button>
+                <div id="signature-list" class="category-content">
+                    <div class="menu-item"><span>Oat Milk Honey Latte</span><span class="price">Rs 650</span></div>
+                    <div class="menu-item"><span>Lavender Haze Latte</span><span class="price">Rs 675</span></div>
+                    <div class="menu-item"><span>Pistachio Rose Latte</span><span class="price">Rs 675</span></div>
+                    <div class="menu-item"><span>Turmeric Golden Latte</span><span class="price">Rs 600</span></div>
+                    <div class="menu-item"><span>Ceremonial Matcha</span><span class="price">Rs 625</span></div>
+                    <div class="menu-item"><span>Spanish Latte</span><span class="price">Rs 550</span></div>
+                    <div class="menu-item"><span>Vanilla Bean Pour-Over</span><span class="price">Rs 525</span></div>
+                    <div class="menu-item"><span>Smoked Maple Latte</span><span class="price">Rs 650</span></div>
+                    <div class="menu-item"><span>Sea Salt Mocha</span><span class="price">Rs 600</span></div>
+                    <div class="menu-item"><span>Affogato Al Caffè</span><span class="price">Rs 700</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  
+<section id="location" class="address-section">
+    <div class="address-container">
+        <div class="address-info">
+            <span class="subtitle">Visit the Roastery</span>
+            <h2 class="section-title">Find <span class="italic-text">Us.</span></h2>
+            
+            <div class="trendy-address">
+                <p class="street">Chandigarh-Patiala National Highway (NH-64)</p>
+                <p class="city-zip">Village Jansla, Rajpura, Punjab 140417</p>
+            </div>
+
+            <div class="hours">
+                <p><strong>Open Daily:</strong> 08:00 AM — 10:00 PM</p>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Chitkara+University+Rajpura+Punjab" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-main">
+                Get Directions
+            </a>
+        </div>
+        
+        <div class="address-visual">
+            <div class="map-circle">
+                <span class="pin">📍</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beans & Beyond | Trendy Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="logo">BEANS & BEYOND</div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">The Menu</a></li>
+<li><a href="#location">Find Us</a></li>
+            <li><a href="about.html" target="_blank">About Us</a></li>
+        </ul>
+    </nav>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+<footer>
+        <p>© 2026 BEANS & BEYOND — STAY CAFFEINATED.</p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

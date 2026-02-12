@@ -1,0 +1,73 @@
+/* ABOUT PAGE SPECIFIC STYLES */
+.about-hero {
+    padding: 150px 10% 80px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-content { flex: 1; }
+.about-visual { flex: 1; }
+
+.main-about-img {
+    width: 100%;
+    border-radius: 40px;
+    box-shadow: 30px 30px 0px var(--accent); /* Trendy offset shadow */
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.stat-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--accent);
+}
+
+.stat-item p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+/* Responsive adjustment */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+    .main-about-img {
+        box-shadow: 15px 15px 0px var(--accent);
+    }
+}
+
+
+/* Update these specific lines in your style.css */
+.about-hero {
+    padding: 100px 10% 60px; /* Reduced from 150px */
+    min-height: 80vh;        /* Reduced from 100vh to pull content up */
+    display: flex;
+    align-items: flex-start; /* Aligns content to the top instead of center */
+}
+
+.about-container {
+    display: flex;
+    align-items: flex-start; /* Ensures text and image start at the same top line */
+    gap: 60px;
+    max-width: 1200px;
+    margin: 40px auto 0;    /* Added a top margin for precise control */
+}

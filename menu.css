@@ -1,0 +1,32 @@
+/* Styling for the Full Menu Page */
+.menu-page {
+    padding-top: 100px; /* Space for the fixed navbar */
+}
+
+.mega-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Columns for large screens */
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.menu-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding-bottom: 8px;
+    font-size: 1rem;
+}
+
+/* Mobile responsive grid */
+@media (max-width: 768px) {
+    .mega-menu-grid {
+        grid-template-columns: 1fr; /* 1 Column on phones */
+    }
+}
